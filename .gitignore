@@ -1,0 +1,35 @@
+# ─── Secrets ───────────────────────────────────────
+.env
+*.env
+secrets.py
+
+# ─── Logs & Data ────────────────────────────────────
+trades_log.json
+v75_bot_log_*.json
+*.log
+
+# ─── Python ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+*.whl
+
+# ─── Virtual Environment ────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ─── IDE / OS ────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
